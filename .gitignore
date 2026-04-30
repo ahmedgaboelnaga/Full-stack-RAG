@@ -1,0 +1,35 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.pytest_cache/
+
+# Virtual environments
+.venv
+venv/
+env/
+
+# Environment Variables
+.env
+.env.local
+
+# Databases and Vector Stores
+lance_db/
+*.duckdb
+*.sqlite
+*.db
+cv.duckdb
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS Generated
+.DS_Store
+Thumbs.db
+
+# Project Specific (Optional to exclude local exploration folders)
+knowledge_base/
+konwledge_base/
